@@ -1,0 +1,10 @@
+package {
+    name = "ipc_namedpipe"
+    version = "0.1.0"
+    license = "MIT"
+}
+dependencies {}
+dev_dependencies {}
+build { entry = "ipc_namedpipe.k" output = "build" }
+test { directory = "tests" }
+verification { directory = "verification" }
